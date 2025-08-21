@@ -1,0 +1,35 @@
+
+Step -o
+sudo yum update -y
+
+sudo yum install git -y
+
+git clone [git hub link ]
+
+gstep-1
+
+sudo dnf update -y
+sudo dnf install -y nginx git
+
+step-2
+
+sudo systemctl start nginx
+sudo systemctl enable nginx
+
+step-3
+removing nginx default files
+
+sudo rm -rf /usr/share/nginx/html/*
+
+step-4
+Copy our Calculator Files
+
+sudo cp -r * /usr/share/nginx/html/
+
+step-5
+Restart Nginx
+
+sudo systemctl restart nginx
+
+
+
